@@ -35,7 +35,7 @@ public class SecondWindStatusEffect extends StatusEffect {
         float missing_health = livingEntity.getMaxHealth() - livingEntity.getHealth();
         float min_heal_range = LNE_Rogues_Mod.tweaksConfig.value.second_wind_missing_health_heal_min_range;
         float max_heal_range = LNE_Rogues_Mod.tweaksConfig.value.second_wind_missing_health_heal_max_range;
-        float randomHeal = new Random().nextFloat() * (max_heal_range - min_heal_range) + 0.01F;
+        float randomHeal = new Random().nextFloat() * (max_heal_range - min_heal_range) + min_heal_range;
         float healAmount = missing_health * randomHeal;
         float maxHeal = LNE_Rogues_Mod.tweaksConfig.value.second_wind_max_heal_hearts * 2F;
         healAmount = Math.min(healAmount, maxHeal);
