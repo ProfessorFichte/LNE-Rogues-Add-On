@@ -143,7 +143,7 @@ publishMods {
         client = true
         server = true
         changelogType = "markdown"
-        requires("spell-engine", "more-rpg-library", "rogues-and-warriors")
+        requires("fabric-api", "more-rpg-library", "rogues-and-warriors", "spell-engine")
         optional("loot-n-explore")
     }
 
@@ -152,9 +152,10 @@ publishMods {
         projectId = providers.environmentVariable("MODRINTH_PROJECT_ID").orElse(providers.environmentVariable("MODRINTH_PROJECT_RAW_ID"))
         accessToken = providers.environmentVariable("MODRINTH_API_KEY")
         minecraftVersions.add(project.minecraft_version)
-        requires { slug = "spell-engine" }
+        requires { slug = "fabric-api" }
         requires { slug = "more-rpg-library" }
         requires { slug = "rogues-and-warriors" }
+        requires { slug = "spell-engine" }
         optional { slug = "loot-n-explore" }
     }
 
