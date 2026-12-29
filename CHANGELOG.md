@@ -3,6 +3,12 @@
 All notable changes to LNE Rogues & Warriors Add-On are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.3.2+1.21.1]
+
+### Fixed
+
+- Second Wind now heals the 10-35% of missing health from its tooltip, it was 1-26% before
+
 ## [1.3.1+1.21.1]
 
 ### Changed
