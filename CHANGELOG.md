@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [1.3.2+1.21.1]
 
+### Changed
+
+- Item frames in the structures now show random weapons, food and other fitting items. Needs More RPG Library 2.9.0
+
 ### Fixed
 
 - Second Wind now heals the 10-35% of missing health from its tooltip, it was 1-26% before

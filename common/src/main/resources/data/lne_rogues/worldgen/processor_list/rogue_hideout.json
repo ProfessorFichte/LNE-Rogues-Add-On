@@ -1,0 +1,23 @@
+{
+  "processors": [
+    {
+      "processor_type": "mrpg_lib:item_frame_items",
+      "items": [
+        "rogues:iron_dagger",
+        "rogues:iron_dagger",
+        "rogues:rogue_armor_head",
+        "minecraft:string"
+      ],
+      "surface": "wall"
+    },
+    {
+      "processor_type": "mrpg_lib:item_frame_items",
+      "items": [
+        "minecraft:writable_book",
+        "minecraft:map",
+        "minecraft:gold_nugget"
+      ],
+      "surface": "floor"
+    }
+  ]
+}

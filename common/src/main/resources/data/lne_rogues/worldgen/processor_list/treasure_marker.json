@@ -1,0 +1,13 @@
+{
+  "processors": [
+    {
+      "processor_type": "mrpg_lib:item_frame_items",
+      "items": [
+        "minecraft:map",
+        "minecraft:map",
+        "minecraft:paper",
+        "minecraft:gold_nugget"
+      ]
+    }
+  ]
+}

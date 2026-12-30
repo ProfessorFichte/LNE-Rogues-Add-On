@@ -8,7 +8,7 @@
         "element_type": "minecraft:single_pool_element",
         "location": "lne_rogues:rogue_hideout",
         "projection": "rigid",
-        "processors": "minecraft:empty"
+        "processors": "lne_rogues:rogue_hideout"
       }
     }
   ]

@@ -1,0 +1,23 @@
+{
+  "processors": [
+    {
+      "processor_type": "mrpg_lib:item_frame_items",
+      "items": [
+        "minecraft:stone_axe",
+        "minecraft:stone_sword",
+        "rogues:iron_glaive",
+        "rogues:iron_glaive"
+      ],
+      "surface": "wall"
+    },
+    {
+      "processor_type": "mrpg_lib:item_frame_items",
+      "items": [
+        "minecraft:bread",
+        "minecraft:bowl",
+        "minecraft:map"
+      ],
+      "surface": "floor"
+    }
+  ]
+}
